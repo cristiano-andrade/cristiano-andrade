@@ -1,22 +1,26 @@
-![Cristiano Andrade — Engineering Leadership](./assets/cover.svg)
+![Cristiano Andrade — Platform, Cloud & DevX](./assets/platform.svg)
 
-I'm Cristiano, an engineering leader based in Brazil. I build teams, set technical direction, and stay hands-on with **Go** and **TypeScript**.
+**Engineering Manager at [Open Finance Brasil](https://openfinancebrasil.org.br/)** · [Connect on LinkedIn](https://www.linkedin.com/in/cristiano-andrade/)
 
-## How I lead
+## From printing presses to developer platforms
 
-**Teams and strategy** · I work with product leaders to set priorities and plan releases. I hire engineers, manage technology budgets, and make time for the team to share what they've learned.
+In 2007, I was a design engineer at a printing equipment company. Three years and one Java job later, I was helping Brazilian retailers switch to electronic invoices.
 
-**Software architecture** · I help engineers choose between direct API calls and asynchronous events. We look at what needs an immediate response and what should happen if a service goes offline.
+That’s where I first led engineers. I built the development and support teams and led our move to AWS.
 
-**Cloud and delivery** · I've led migrations from on-premises infrastructure to AWS and moved workloads from Amazon ECS to Kubernetes on EKS. I've also introduced continuous delivery and production monitoring.
+In 2015, I co-founded **iDtrust**. We brought several financial products together on one credit platform. As CTO and Chief Product Owner, I helped shape both its architecture and its roadmap.
 
-## Technical skills
+At **DM**, I led the launch of **DM Pag**, a buy now, pay later product. Then I helped build an internal developer portal. **The people I built software with became the people I built it for.**
 
-| Area | Technologies and practices |
-| --- | --- |
-| **Architecture** | Event-driven systems, REST APIs, gRPC, serverless applications |
-| **Cloud** | AWS CDK, AWS Lambda, Docker, Kubernetes, Amazon ECS and EKS |
-| **Data & messaging** | PostgreSQL, DynamoDB, Apache Kafka, RabbitMQ |
-| **Operations** | CI/CD, GitHub Actions, OpenTelemetry, Datadog |
-| **Languages** | Go, TypeScript, Java, Python, Dart |
-| **Web & mobile** | React, Flutter |
+I joined **Open Finance Brasil** as Head of Product. Today I lead **Platform, Cloud & DevX**. I still think about our internal platforms in terms of what changes for the people who use them.
+
+*What can a developer do on their own today that used to take a ticket and a meeting?*
+
+## Skills
+
+- **Leadership** · Engineering management, product strategy, mentoring, team building
+- **Platform engineering** · Developer experience, AWS, Kubernetes, Docker, CI/CD, observability
+- **Architecture** · Event-driven systems, REST, gRPC, Kafka, PostgreSQL, DynamoDB
+- **Code** · Go, Java, TypeScript, Python, Dart, React, Flutter
+
+Outside work, I co-founded **Scrum & Agility Brasil**, the first official Scrum Alliance user group in Brazil.
