@@ -1,27 +1,22 @@
-![Cristiano Andrade — Projetos e experimentos](./assets/capa.svg)
+![Cristiano Andrade — Engineering Leadership](./assets/cover.svg)
 
-Oi, eu sou o Cristiano! 👋 Sou desenvolvedor brasileiro e gosto de aprender testando ideias. Às vezes, bastam duas linhas de Java. Outras vezes, preciso abrir espaço na mesa pra uma placa e algumas tags NFC.
+I'm Cristiano, an engineering leader based in Brazil. I build teams, set technical direction, and stay hands-on with **Go** and **TypeScript**.
 
-## Perguntas que viraram código
+## How I lead
 
-### Dá pra guardar um link numa etiqueta?
+**Teams and strategy** · I work with product leaders to set priorities and plan releases. I hire engineers, manage technology budgets, and make time for the team to share what they've learned.
 
-Dá! Adaptei a biblioteca da Adafruit para usar o leitor PN532 com o Mongoose OS. Com algumas linhas de **C++**, consigo [gravar uma URL numa tag NFC][nfc].
+**Software architecture** · I help engineers choose between direct API calls and asynchronous events. We look at what needs an immediate response and what should happen if a service goes offline.
 
-### E se eu tentar pagar a mesma conta duas vezes?
+**Cloud and delivery** · I've led migrations from on-premises infrastructure to AWS and moved workloads from Amazon ECS to Kubernetes on EKS. I've also introduced continuous delivery and production monitoring.
 
-Num experimento em **Go** com o Hyperledger Fabric, a primeira chamada a [`MakePayment`][pagamento] registra a data e marca a conta como paga. Na segunda, a função responde `It was Paid`.
+## Technical skills
 
-### Como ensinar uma nova operação à calculadora?
-
-Nesse exercício de programação funcional em **Java**, [a calculadora guarda dois números][calculadora]. Quem chama `calc` escolhe a operação. [Nos testes][testes], passo uma função pra somar (`plus`) e outra pra dividir (`divide`).
-
----
-
-Tem uma ideia de experimento? [Me conta numa issue][ideia].
-
-[nfc]: https://github.com/cristiano-andrade/arduino-adafruit-pn532/blob/94ccb2bf005194cb89573845010e132982bef9f6/src/mgos_arduino_adafruit_pn532.cpp#L69-L79
-[pagamento]: https://github.com/cristiano-andrade/hyperledger-chaincode-test/blob/0b0a3c91e845d8dc8ff1827e8f766b4eae39a580/chaincode-test.go#L85-L118
-[calculadora]: https://github.com/cristiano-andrade/fp-for-java-developers/blob/2cb84092a0642d6411cefd92f28c6730e9fc10e6/src/main/java/io/cristiano/fp/forjavadevelopers/functions/Calculator.java#L6-L19
-[testes]: https://github.com/cristiano-andrade/fp-for-java-developers/blob/2cb84092a0642d6411cefd92f28c6730e9fc10e6/src/test/java/io/cristiano/fp/forjavadevelopers/functions/test/Function2TestCase.java#L12-L48
-[ideia]: https://github.com/cristiano-andrade/cristiano-andrade/issues/new
+| Area | Technologies and practices |
+| --- | --- |
+| **Architecture** | Event-driven systems, REST APIs, gRPC, serverless applications |
+| **Cloud** | AWS CDK, AWS Lambda, Docker, Kubernetes, Amazon ECS and EKS |
+| **Data & messaging** | PostgreSQL, DynamoDB, Apache Kafka, RabbitMQ |
+| **Operations** | CI/CD, GitHub Actions, OpenTelemetry, Datadog |
+| **Languages** | Go, TypeScript, Java, Python, Dart |
+| **Web & mobile** | React, Flutter |

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 288" width="1200" height="288" role="img" aria-labelledby="title desc">
-  <title id="title">Cristiano Andrade — Projetos e experimentos</title>
-  <desc id="desc">Um computador de tubo com o terminal aberto, uma caneca e uma planta à luz da lua.</desc>
+  <title id="title">Cristiano Andrade — Engineering Leadership</title>
+  <desc id="desc">Pixel art of a computer with an open terminal, a coffee mug, and a plant against a moonlit skyline.</desc>
   <defs>
     <clipPath id="frame"><rect width="1200" height="288" rx="22"/></clipPath>
     <linearGradient id="sky" x2="0" y2="1">
@@ -77,6 +77,6 @@
       <path fill="#9e5158" d="M365 71h14v1h-14zM375 72h4v4h-2v2h-2z"/>
     </g>
     <text x="60" y="141" fill="#fff6e8" font-family="Arial, Helvetica, sans-serif" font-size="73" letter-spacing="-2.6" font-weight="700">Cristiano Andrade</text>
-    <text x="64" y="202" fill="#86ebcf" font-family="Menlo, Consolas, monospace" font-size="32">&gt; projetos e experimentos<tspan fill="#ff996a">_</tspan></text>
+    <text x="64" y="202" fill="#86ebcf" font-family="Menlo, Consolas, monospace" font-size="34">&gt; Engineering Leadership<tspan fill="#ff996a">_</tspan></text>
   </g>
 </svg>
