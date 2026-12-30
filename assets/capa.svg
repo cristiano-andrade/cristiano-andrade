@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 288" width="1200" height="288" role="img" aria-labelledby="title desc">
+  <title id="title">Cristiano Andrade — Projetos e experimentos</title>
+  <desc id="desc">Um computador de tubo com o terminal aberto, uma caneca e uma planta à luz da lua.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="288" rx="22"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#151938"/>
+      <stop offset=".44" stop-color="#494980"/>
+      <stop offset=".77" stop-color="#b2689a"/>
+      <stop offset="1" stop-color="#ffab79"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#101628"/>
+      <stop offset=".52" stop-color="#12192e"/>
+      <stop offset=".78" stop-color="#141830" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glass">
+      <stop stop-color="#164252"/>
+      <stop offset="1" stop-color="#102439"/>
+    </radialGradient>
+    <pattern id="keys" width="4" height="3" patternUnits="userSpaceOnUse">
+      <path fill="#65516a" d="M0 0h4v3H0z"/>
+      <path fill="#ffe1be" d="M0 0h3v2H0z"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <g transform="scale(3)" shape-rendering="crispEdges">
+      <path fill="url(#sky)" d="M0 0h400v96H0z"/>
+      <!-- Night sky -->
+      <path fill="#ffedc6" d="M363 9h7v1h-3v2h-2v3h-1v5h1v2h2v2h3v1h5v-1h2v2h-2v2h-3v1h-8v-1h-2v-1h-2v-2h-2v-3h-1v-7h1v-2h2v-2h3z"/>
+      <path fill="#fff4d8" d="M279 17h1v2h2v1h-2v2h-1v-2h-2v-1h2zM341 8h1v2h2v1h-2v2h-1v-2h-2v-1h2zM388 29h1v2h2v1h-2v2h-1v-2h-2v-1h2zM227 11h1v1h-1zM256 29h1v1h-1zM315 14h1v1h-1zM350 27h1v1h-1zM382 14h1v1h-1zM393 6h1v1h-1z"/>
+      <path fill="#afbcf3" d="M211 22h2v1h-2zM249 15h1v1h-1zM263 6h1v1h-1zM274 32h1v1h-1zM299 7h1v1h-1zM327 22h1v1h-1zM334 16h1v1h-1zM365 33h1v1h-1zM388 21h1v1h-1z"/>
+      <path fill="#dba5cf" opacity=".35" d="M234 40h18v-2h6v-2h13v2h4v2h13v2h-54zM261 45h17v1h-17zM337 40h14v-2h12v-2h7v2h5v3h9v1h-47zM376 44h23v2h-23z"/>
+      <!-- Skyline -->
+      <path fill="#654f86" d="M200 70V51h24v9h11V50h17v14h8V53h6V45h1v8h7v8h18V48h76v15h16V50h5v-3h8v3h3v34H200z"/>
+      <path fill="#37345f" d="M216 81V61h23V50h3v-2h9v2h4v20h17V56h8V46h2v-6h1v6h2v10h6v10h50V54h10v-5h6V38h1v11h4v14h10v-6h18V71h10v13z"/>
+      <path fill="#ffc68f" opacity=".8" d="M244 54h2v2h-2zM249 54h2v2h-2zM244 60h2v2h-2zM276 60h2v2h-2zM285 64h2v2h-2zM354 53h2v2h-2zM358 57h2v2h-2zM354 61h2v2h-2zM386 61h2v2h-2zM386 65h2v2h-2z"/>
+      <path fill="#201f3f" d="M217 81V66h15v-3h9v10h15v-9h14v9h12v-6h69V57h4v12h20v-6h11v-9h7v-3h5v3h2v30z"/>
+      <path fill="#9b8ac2" d="M260 68h2v2h-2zM264 68h2v2h-2zM389 58h2v3h-2zM393 58h2v3h-2zM393 69h2v3h-2z"/>
+      <!-- Desk -->
+      <path fill="#251d38" d="M207 78h193v19H207z"/>
+      <path fill="#ac636a" d="M207 78h193v10H207z"/>
+      <path fill="#ec9873" d="M211 78h189v1H211zM237 84h25v1h-25zM279 85h15v1h-15zM375 84h25v1h-25zM269 87h131v2H269z"/>
+      <path fill="#6c3f59" d="M215 89h185v3H215zM258 81h20v2h-20zM286 79h67v3h-67zM361 79h24v2h-24z"/>
+      <path fill="url(#shade)" d="M0 0h400v97H0z"/>
+      <!-- CRT case -->
+      <path fill="#171934" d="M291 27h49v2h6v2h5v4h2v33h-2v3h-5v2h1v6h-3v2h-54v-3h-2v-6h2v-2h-3v-3h-2V32h2v-3h4z"/>
+      <path fill="#82647c" d="M337 31h8v2h4v3h2v31h-3v2h-12zM338 73h7v5h-7z"/>
+      <path fill="#4e3e5a" d="M344 39h1v12h-1zM347 39h1v12h-1z"/>
+      <path fill="#e4ad93" d="M290 29h49v2h2v2h1v34h-2v2h-50v-2h-2V31h2zM291 72h49v6h-49z"/>
+      <path fill="#ffe3bd" d="M290 29h48v2h-48v35h-2V31h2zM291 72h49v1h-49z"/>
+      <path fill="#bd8482" d="M291 67h48v-2h1V33h2v34h-2v2h-49zM291 77h49v1h-49z"/>
+      <path fill="#93667a" d="M294 33h41v1h2v27h-2v2h-41v-2h-2V35h2z"/>
+      <path fill="#11172c" d="M295 34h39v2h2v24h-2v2h-39v-2h-2V36h2zM315 74h20v2h-20z"/>
+      <path fill="url(#glass)" d="M298 36h33v1h2v2h1v18h-1v2h-2v1h-33v-1h-2v-2h-1V39h1v-2h2z"/>
+      <path fill="#896075" d="M293 64h8v2h-8zM327 64h8v2h-8zM294 74h2v2h-2zM298 74h2v2h-2zM302 74h2v2h-2z"/>
+      <path fill="#80f7ce" d="M332 64h3v2h-3zM301 40h2v1h2v2h2v2h-2v2h-2v1h-2v-2h2v-1h1v-2h-1v-1h-2zM309 46h7v2h-7zM301 51h9v1h-9zM306 54h12v1h-12zM323 51h4v1h-4z"/>
+      <path fill="#ffa27e" d="M312 51h9v1h-9zM301 54h3v1h-3zM320 54h4v1h-4z"/>
+      <!-- Keyboard and mouse -->
+      <path fill="#33253e" d="M289 79h45v2h2v2h2v4h-53v-4h2v-2h2zM345 81h9v1h2v4h-13v-4h2z"/>
+      <path fill="#c68b85" d="M290 79h43v2h2v2h1v2h-49v-2h1v-2h2zM345 82h9v2h-9z"/>
+      <path fill="url(#keys)" d="M291 79h41v2h2v2h-45v-2h2z"/>
+      <path fill="#ffe1be" d="M303 82h15v1h-15zM346 81h6v2h-6z"/>
+      <!-- Coffee -->
+      <path fill="#191d35" d="M257 67h18v3h5v8h-5v2h-2v2h-14v-2h-2z"/>
+      <path fill="#ff935e" d="M259 68h14v2h5v7h-5v2h-2v1h-10v-1h-2z"/>
+      <path fill="#552f4b" d="M261 69h10v1h-10zM273 72h3v3h-3z"/>
+      <path fill="#ffda9b" d="M259 68h14v1h-14zM260 71h2v6h-2z"/>
+      <path fill="#ffe9d3" opacity=".8" d="M263 65v-4h-2v-4h2v-3h2v4h-2v2h2v5zM268 64v-4h2v-3h2v4h-2v3z"/>
+      <!-- Potted plant -->
+      <path fill="#173747" d="M370 71V60h-6v-2h-3v-3h-2v-7h6v2h3v2h2V41h3v-2h4v14h3v-3h7v7h-2v3h-5v3h-5v8z"/>
+      <path fill="#3eaf98" d="M371 69V58h-6v-2h-3v-5h4v2h2v2h3V44h2v-3h3v10h-2v7h2v-3h4v-3h5v4h-2v2h-5v3h-5v8z"/>
+      <path fill="#8ee7ad" d="M372 47h2v-5h2v7h-2v3h-2zM362 51h4v2h-4zM380 52h5v2h-5zM362 61h5v2h3v3h-4v-2h-4zM377 63h5v2h-5z"/>
+      <path fill="#24203b" d="M361 66h22v6h-2v6h-2v2h-14v-2h-2v-6h-2z"/>
+      <path fill="#df805e" d="M363 68h18v3h-2v5h-2v2h-10v-2h-2v-5h-2z"/>
+      <path fill="#ffbe81" d="M363 68h18v1h-18zM365 72h3v4h-3z"/>
+      <path fill="#9e5158" d="M365 71h14v1h-14zM375 72h4v4h-2v2h-2z"/>
+    </g>
+    <text x="60" y="141" fill="#fff6e8" font-family="Arial, Helvetica, sans-serif" font-size="73" letter-spacing="-2.6" font-weight="700">Cristiano Andrade</text>
+    <text x="64" y="202" fill="#86ebcf" font-family="Menlo, Consolas, monospace" font-size="32">&gt; projetos e experimentos<tspan fill="#ff996a">_</tspan></text>
+  </g>
+</svg>
